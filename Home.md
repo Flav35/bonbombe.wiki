@@ -1,15 +1,15 @@
 # Compilation
-Dans le dossier "developpement" : _make_
+Dans le dossier developpement : _make_
 
 # Lancement
 Utilisation de RMI pour distribuer nos objets, et utilisation d'un serveur de nommage pour les référencer.
 
 ## Nommage
-A lancer en 1er : "./nommage.sh"
+A lancer en 1er : _./nommage.sh_
 ## Serveur
-A lancer en 2nd : "./serveur.sh"
+A lancer en 2nd : _./serveur.sh_
 ## Clients
-"./client.sh"
+_./client.sh_
 
 # JavaDoc
-"make documentation"
+_make documentation_
