@@ -10,3 +10,6 @@ A lancer en 1er : "./nommage.sh"
 A lancer en 2nd : "./serveur.sh"
 ## Clients
 "./client.sh"
+
+# JavaDoc
+"make documentation"
